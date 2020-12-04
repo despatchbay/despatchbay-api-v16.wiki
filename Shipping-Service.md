@@ -4,7 +4,7 @@ The Shipping Service lets you lookup which shipping services are available servi
 
 ## Changes since v15
 
-The changes between v15 and v16 reflect the provision of full customs information for all destinations outside of the UK.
+The changes between [v15](https://github.com/despatchbay/despatchbay-api-v15/wiki/Shipping-Service) and v16 reflect the requirement for full customs information when sending to any destination outside of the UK.
 
 > **Note:** When sending outside the UK (Including the all EU destinations, Channel Islands, Republic of Ireland and Northern Ireland) all fields of `ParcelContentType` become mandatory.
 

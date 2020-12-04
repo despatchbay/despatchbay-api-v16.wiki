@@ -1,8 +1,8 @@
 http://api.despatchbay.com/soap/v16/account?wsdl
 
-> **Changes:** No changes to the Account Service have been introduced between v15 and v16.
-
 The Account Service returns some basic information relating to your account. Currently you can use the Account Service to determine your account ID, name and available balance.
+
+> **Changes:** No changes to the Account Service have been introduced between v15 and v16.
 
 ## Methods
 

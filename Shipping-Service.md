@@ -6,6 +6,8 @@ The Shipping Service lets you lookup which shipping services are available servi
 
 The changes between v15 and v16 reflect the provision of full customs information for all destinations outside of the UK.
 
+> **Note:** When sending outside the UK (Including the all EU destinations, Channel Islands, Republic of Ireland and Northern Ireland) all fields of `ParcelContentType` become mandatory.
+
 * New [`ParcelContentType`](#parcelcontenttype) object
 * New [`ArrayOfParcelContentType`](#arrayofparcelcontenttype) object
 * `Value` has been removed from [`ParcelType`](#parceltype)

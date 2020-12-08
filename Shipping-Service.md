@@ -4,9 +4,11 @@ The Shipping Service lets you lookup which shipping services are available servi
 
 ## Changes since v15
 
-The changes between [v15](https://github.com/despatchbay/despatchbay-api-v15/wiki/Shipping-Service) and v16 reflect the requirement for full customs information when sending to any destination outside of the UK.
+The changes between [v15](https://github.com/despatchbay/despatchbay-api-v15/wiki/Shipping-Service) and v16 reflect the requirement for full customs information when sending to any destination outside of the UK. When adding a new shipment, in addition to specifying parcel level data, each parcel must also contain data describing its contents. This data includes weight, monetary value, currency, HS tariff code and country of origin.
 
-> **Note:** When sending outside the UK (Including the all EU destinations, Channel Islands, Republic of Ireland and Northern Ireland) all fields of `ParcelContentType` become mandatory.
+> **Note:** When sending outside the UK (Including all EU member states, the Channel Islands and the Republic of Ireland) all fields of `ParcelContentType` become mandatory.
+
+> **Hint:** It is good practice to begin supplying customs data for UK shipments bound for Norther Ireland (Postcodes beginning with BT). There is a strong likelihood that this will also soon become a requirement and the validation in this API will change to support that as and when necessary.
 
 * New [`ParcelContentType`](#parcelcontenttype) object
 * New [`ArrayOfParcelContentType`](#arrayofparcelcontenttype) object

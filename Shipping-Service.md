@@ -8,7 +8,7 @@ The changes between [v15](https://github.com/despatchbay/despatchbay-api-v15/wik
 
 > **Note:** When sending outside the UK (Including all EU member states, the Channel Islands and the Republic of Ireland) all fields of `ParcelContentType` become mandatory.
 
-> **Hint:** It is good practice to begin supplying customs data for UK shipments bound for Norther Ireland (Postcodes beginning with BT). There is a strong likelihood that this will also soon become a requirement and the validation in this API will change to support that as and when necessary.
+> **Hint:** It is good practice to begin supplying customs data for UK shipments bound for Northern Ireland (Postcodes beginning with BT). There is a strong likelihood that this will also soon become a requirement and the validation in this API will change to support that as and when necessary.
 
 * New [`ParcelContentType`](#parcelcontenttype) object
 * New [`ArrayOfParcelContentType`](#arrayofparcelcontenttype) object

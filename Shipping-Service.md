@@ -14,6 +14,7 @@ The changes between [v15](https://github.com/despatchbay/despatchbay-api-v15/wik
 * New [`ArrayOfParcelContentType`](#arrayofparcelcontenttype) object
 * `Value` has been removed from [`ParcelType`](#parceltype)
 * `Currency` has been added to [`ParcelType`](#parceltype)
+* `ExportReason` has been added to [`ParcelType`](#parceltype). See [Export Reasons](#export-reasons) 
 * `Contents`of [`ParcelType`](#parceltype) now accepts an [`ArrayOfParcelContentType`](#arrayofparcelcontenttype)
 
 ## Methods
@@ -409,6 +410,7 @@ The `ParcelType` object represents a parcel
     <xsd:element name="Width" type="xsd:float" minOccurs="1" maxOccurs="1"/>
     <xsd:element name="Height" type="xsd:float" minOccurs="1" maxOccurs="1"/>
     <xsd:element name="Currency" type="xsd:string" minOccurs="1" maxOccurs="1"/>
+    <xsd:element name="ExportReason" type="xsd:string" minOccurs="1" maxOccurs="1"/>
     <xsd:element name="ParcelContents" type="tns:ArrayOfParcelContentType" minOccurs="1" maxOccurs="1"/>
     <xsd:element name="TrackingNumber" type="xsd:string" minOccurs="0" maxOccurs="1"/>
   </xsd:all>
@@ -424,10 +426,25 @@ The `ParcelType` object represents a parcel
 | `Width`          | Float  | The width of the parcel in cm (second longest dimension)
 | `Height`         | Float  | The height of the parcel in cm (shortest dimension)
 | `Currency`       | String | The currency used for the parcel (`EUR`, `USD` or `GBP`)
+| `ExportReason`   | String | The reason for the shipment. See [`Export Reasons`](#export-reasons)
 | `Contents`       | [`ArrayOfParcelContentType`](#arrayofparcelcontenttype)       | An array of parcels contents
 | `TrackingNumber` | String | The parcel tracking number (only relevant in return context)
 
 > **Changes:** `Value` has been removed from this object since v15. `Currency` has been added. `Contents` is now an [`ArrayOfParcelContentType`](#arrayofparcelcontenttype) 
+
+#### Export Reasons
+
+The most common reason for export, in the case of goods which you have sold to your customer customer is "Sold". Other reasons for export should be used correctly and with caution. Failure to supply an accurate reason for export could result in additional fees, fines and the delay or return of your shipment. If you are in any doubt as to which values to choose please get in touch and we will do our best to advise.
+
+| Reason            | Value   
+| ----------------- | ----------- 
+| Sold              | `SOLD`
+| Gift              | `GIFT`
+| Commercial Sample | `SAMPLE`
+| Personal Effects  | `PERSONAL`
+| Return Shipment   | `RETURN`
+| Documents         | `DOC`
+
 
 
 ### ArrayOfParcelType

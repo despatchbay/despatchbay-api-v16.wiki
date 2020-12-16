@@ -465,7 +465,7 @@ The `ParcelContentType` object represents an item within a parcel
 | ---------------- | ------ | -----------
 | `Description`    | String | Description of the item
 | `UnitQuantity`   | Integer| The quantity of this item within the parcel
-| `UnitWeight`     | Integer| The weight of one unit of the item (in grams)
+| `UnitWeight`     | Float  | The weight of one unit of the item (in kg)
 | `UnitValue`      | Float  | The value of one unit of the item (In the currency specified in the parent [`ParcelType`](#parceltype)
 | `TariffCode`     | String | The HS Tariff Code / Commodity code of the item
 | `OriginCountryCode`| String | The country of origin of the item (ISO 3166-1 alpha-2 code)

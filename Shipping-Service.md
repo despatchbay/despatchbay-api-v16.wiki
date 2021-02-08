@@ -613,6 +613,7 @@ The `ShipmentRequestType` object represents a shipment you intend to create
     <xsd:element name="SenderAddress" type="tns:SenderAddressType" minOccurs="0" maxOccurs="1"/>
     <xsd:element name="RecipientAddress" type="tns:RecipientAddressType" minOccurs="1" maxOccurs="1"/>
     <xsd:element name="FollowShipment" type="xsd:boolean" minOccurs="0" maxOccurs="1"/>
+    <xsd:element name="RecipientEoriNumber" type="xsd:string" minOccurs="0" maxOccurs="1"/>
   </xsd:all>
 </xsd:complexType>
 ```
@@ -626,6 +627,7 @@ The `ShipmentRequestType` object represents a shipment you intend to create
 | `SenderAddress`      | [`SenderAddressType`](#senderaddresstype)       | The address of the sender
 | `RecipientAddress`   | [`RecipientAddressType`](#recipientaddresstype) | The address of the recipient
 | `FollowShipment`     | Boolean                                         | Follow the shipment on the Despatch Bay dashboard (optional)
+| `RecipientEoriNumber`| String                                          | EORI number of recipient (optional - if recipient is an EU business)
 
 ### ShipmentReturnType
 

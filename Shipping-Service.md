@@ -24,6 +24,7 @@ The changes between [v15](https://github.com/despatchbay/despatchbay-api-v15/wik
 * [GetCollection](#getcollection)
 * [GetCollections](#getcollections)
 * [GetShipment](#getshipment)
+* [GetShipmentByClientReference](#getshipmentbyclientreference)
 * [AddShipment](#addshipment)
 * [BookShipments](#bookshipments)
 * [CancelShipment](#cancelshipment)
@@ -217,6 +218,31 @@ The `GetShipment` method returns an existing shipment from Despatch Bay
 | Input                 | Output                                      |
 | --------------------- | ------------------------------------------- |
 | (String) `ShipmentID` | [`ShipmentReturnType`](#shipmentreturntype) |
+
+### GetShipmentByClientReference
+
+The `GetShipmentByClientReference` method accepts a ClientReference and returns any matching shipment. It is the responsibility of the customer to ensure uniqueness of ClientReferences. In the case of duplicate references, this method returns the newest shipment.
+
+```wsdl
+<message name="GetShipmentByClientReferenceRequest">
+  <part name="ClientReference" type="xsd:string"/>
+</message>
+<message name="GetShipmentByClientReferenceResponse">
+  <part name="return" type="tns:ShipmentReturnType"/>
+</message>
+
+...
+
+<operation name="GetShipmentByClientReference">
+  <documentation>Returns an existing shipment matching a given ClientReference</documentation>
+  <input message="tns:GetShipmentByClientReferenceRequest"/>
+  <output message="tns:GetShipmentByClientReferenceResponse"/>
+</operation>
+```
+
+| Input                      | Output                                      |
+| -------------------------- | ------------------------------------------- |
+| (String) `ClientReference` | [`ShipmentReturnType`](#shipmentreturntype) |
 
 ### CancelShipment
 
